@@ -1,0 +1,33 @@
+{
+  "name": "ashu-autumn-valley",
+  "version": "1.0.0",
+  "description": "Ashu's pixel-art autumn portfolio",
+  "scripts": {
+    "dev": "vite",
+    "sprites": "node scripts/sprites.ts && node scripts/ui-art.ts",
+    "typecheck": "tsc",
+    "build": "npm run sprites && tsc && vite build",
+    "build:single": "npm run sprites && tsc && vite build --mode single",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible": "^6.0.0",
+    "@fontsource/pixelify-sans": "^6.0.0",
+    "@fontsource/press-start-2p": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "type": "module",
+  "private": "true",
+  "engines": {
+    "node": ">=22.18"
+  }
+}
